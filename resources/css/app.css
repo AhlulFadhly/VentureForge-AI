@@ -1,0 +1,37 @@
+/* 1. IMPORT INTER DARI GOOGLE FONTS DI BARIS PALING ATAS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* 2. BARU IMPORT TAILWIND */
+@import "tailwindcss";
+
+@theme {
+  --color-mb-bg: #FFFFFF;
+  --color-mb-surface: #FAFAFA;
+  --color-mb-surface-alt: #F4F4F5;
+  --color-mb-border: #E4E4E7;
+  
+  --color-mb-text-main: #111111;
+  --color-mb-text-muted: #71717A;
+  --color-mb-text-light: #A1A1AA;
+
+  --color-mb-action-bg: #111111;
+  --color-mb-action-hover: #27272A;
+  --color-mb-action-text: #FFFFFF;
+
+  /* Ubah variabel menjadi Inter */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-full: 9999px;
+  --radius-card: 24px;
+}
+
+@layer base {
+  /* 3. ATURAN SAPU JAGAT: Paksa semua elemen menggunakan Inter */
+  * {
+    font-family: var(--font-sans) !important;
+  }
+
+  body {
+    @apply bg-mb-bg text-mb-text-main font-sans antialiased selection:bg-mb-text-main selection:text-white;
+  }
+}
